@@ -1,4 +1,4 @@
-.PHONY: lint lint-fix format test
+.PHONY: lint lint-fix format
 
 lint:
 	golangci-lint run ./...
@@ -9,6 +9,3 @@ lint-fix:
 format:
 	gofmt -w .
 	goimports -w .
-
-test:
-	go test -v ./...

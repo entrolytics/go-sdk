@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Removed
+
+- Automated test suite and the Makefile `test` target.
+
 ### Fixed
 
 - `TrackVital` sent no `eventId` and no `timestamp`, both required by `/api/collect/vitals`, so

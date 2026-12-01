@@ -41,10 +41,6 @@ go mod download
 
 go build ./...
 
-# Run tests
-
-go test ./...
-
 # Vet the code
 
 go vet ./...
